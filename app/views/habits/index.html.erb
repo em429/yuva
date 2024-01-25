@@ -18,7 +18,7 @@
   <% @habits.each do |habit| %>
 
       <turbo-frame id="habit_completions_<%= habit.id%>">
-        <%= render_themed_widget(habit, @dates) %>
+        <%= render 'habit_completions', habit: habit, dates: @dates %>
       </turbo-frame>
 
   <% end %>
