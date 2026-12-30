@@ -5,6 +5,16 @@
 
 @layer components {
 
+  .habit-completed {
+    @apply mt-1 shadow-md shadow-indigo-200 border border-indigo-400 bg-indigo-200;
+  }
+  .habit-today {
+    @apply mt-2 shadow-inner shadow-orange-300 border border-orange-200 bg-white;
+  }
+  .habit-default {
+    @apply mt-2 bg-indigo-50 border border-indigo-100 shadow-inner shadow-indigo-200;
+  }
+
   .tooltip {
     @apply invisible absolute
     p-2 ml-[-30px] mt-[-41px]
